@@ -4,7 +4,7 @@
 
 | Topic          | Type                  | Fonction                                            |
 |----------------|-----------------------|-----------------------------------------------------|
-| /battery_level | std_msgs::Inte32      | Niveau de la batterie                               |
+| /battery_level | std_msgs::Int32      | Niveau de la batterie                               |
 | /log           | std_msgs::String      | Log                                                 |
 | /cmdmotors     | robairmain::MotorsCmd | Commande des moteurs                                |
 | /eyes          | std_msgs::UInt8       | Identifiant de la matrice des yeux actuel           |
