@@ -1,7 +1,12 @@
 #Pinout Arduino
 
-|6 | Yeux |
-|A6 | ARU  |
-|2 | Relais gauche|
-|3 | Relais droit |
-|7 | Servo tête |
+|Pin | Connexion      |
+|----|----------------|
+|2   | Relais md49    |
+|5   | ARU            |
+|6   | Yeux           |
+|7   | Servo tête     |
+|A0  | Bumper Avant   |
+|A1  | Bumper Arrière |
+|A2  | Toucher droit  |
+|A3  | Toucher gauche |
