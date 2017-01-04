@@ -14,8 +14,18 @@
 ##Étape 2 : Assemblage base moteurs
 ##Étape 3 : Assemblage boîtier électronique
 ##Étape 4 : Assemblage tête
+
+| Matériel              | Quantité | Type                        |
+|-----------------------|----------|-----------------------------|
+| tige filté m4 250 mm  | 4        |                             | 
+
 ##Étape 6 : Assemblage porte tablette
 ##Étape 7 : Installation capteurs
 ##Étape 8 : Câblages
+| Câbles                | Longueur | Type                        |
+|-----------------------|----------|-----------------------------|
+| Data buste            | 1400     | gaine 8 câbles              | 
+| Alimentation 5V Buste | 1400     | section 1.5 mm              | 
+
 
 
