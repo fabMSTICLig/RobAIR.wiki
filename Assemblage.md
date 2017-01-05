@@ -26,6 +26,10 @@
 |-----------------------|----------|-----------------------------|
 | Data buste            | 1400     | gaine 8 câbles              | 
 | Alimentation 5V Buste | 1400     | section 1.5 mm              | 
+| Alim Batterie Rouge   | 340      | section 1.5 mm              | 
+| Alim Batterie Noir    | 340      | section 1.5 mm              | 
+| Charge Batterie Rouge | 360      | section 1.5 mm              | 
+| Charge Batterie Noir  | 210      | section 1.5 mm              | 
 
 
 
