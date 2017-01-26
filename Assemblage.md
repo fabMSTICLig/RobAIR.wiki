@@ -13,6 +13,16 @@
 ##Étape 1 : Préparation des pots
 ##Étape 2 : Assemblage base moteurs
 ##Étape 3 : Assemblage boîtier électronique
+| Câbles                   | Longueur | Type                        |
+|--------------------------|----------|-----------------------------|
+| MD49-Relai Rouge         | 80       | section 1.5 mm              | 
+| Alim-Relai Rouge         | 130      | section 1.5 mm              | 
+| MD49-Alim Rouge          | 110      | section 1.5 mm              | 
+| MD49-Alim Noir           | 110      | section 1.5 mm              | 
+| Alim-Relai 5V Rouge+Noir | 200      | section 0.2 mm              | 
+| Alim-Arduino 5V Noir     | 200      | section 0.2 mm              | 
+
+
 ##Étape 4 : Assemblage tête
 
 | Matériel              | Quantité | Type                        |
