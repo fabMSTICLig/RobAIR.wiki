@@ -1,6 +1,16 @@
 #Création des pièces
 ##Découpe laser
-###Porte tablette
+
+| Câbles                   | Quantité | Type          | Fichier  |
+|--------------------------|----------|---------------|----------|
+| base                     | 2        | medium  5 mm  | [base.svg](https://github.com/FabmsticLig/RobAIR/blob/master/docs/meca/base.svg)| 
+| étage boitier électro    | 4        | medium  5 mm  | [base.svg](https://github.com/FabmsticLig/RobAIR/blob/master/docs/meca/base.svg)| 
+| fixation cou-servo       | 1        | medium  5 mm  | [cou.svg](https://github.com/FabmsticLig/RobAIR/blob/master/docs/meca/cou.svg)| 
+| base cou-tête            | 1        | medium  5 mm  | [cou.svg](https://github.com/FabmsticLig/RobAIR/blob/master/docs/meca/cou.svg)| 
+| arceau tête              | 2        | medium  5 mm  | [cou.svg](https://github.com/FabmsticLig/RobAIR/blob/master/docs/meca/cou.svg)| 
+| porteur tablette fond    | 1        | plexi 5 mm    | [holder tablette 2](https://github.com/FabmsticLig/RobAIR/blob/master/docs/meca/holder%20tablette2.svg)|
+| porteur tablette milieu  | 1        | plexi 5 mm    | [holder tablette 2](https://github.com/FabmsticLig/RobAIR/blob/master/docs/meca/holder%20tablette2.svg)|
+| porteur tablette bras    | 2        | plexi 5 mm    | [holder tablette 2](https://github.com/FabmsticLig/RobAIR/blob/master/docs/meca/holder%20tablette2.svg)|
 ##Impression 3D
 ###Porte tablette base
 ##PCB
