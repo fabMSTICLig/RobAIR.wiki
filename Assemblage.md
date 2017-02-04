@@ -1,7 +1,7 @@
 #Création des pièces
 ##Découpe laser
 
-| Câbles                   | Quantité | Type          | Fichier  |
+| Objets                   | Quantité | Type          | Fichier  |
 |--------------------------|----------|---------------|----------|
 | base                     | 2        | medium  5 mm  | [base.svg](https://github.com/FabmsticLig/RobAIR/blob/master/docs/meca/base.svg)| 
 | étage boitier électro    | 4        | medium  5 mm  | [base.svg](https://github.com/FabmsticLig/RobAIR/blob/master/docs/meca/base.svg)| 
@@ -12,6 +12,13 @@
 | porteur tablette milieu  | 1        | plexi 5 mm    | [holder tablette 2](https://github.com/FabmsticLig/RobAIR/blob/master/docs/meca/holder%20tablette2.svg)|
 | porteur tablette bras    | 2        | plexi 5 mm    | [holder tablette 2](https://github.com/FabmsticLig/RobAIR/blob/master/docs/meca/holder%20tablette2.svg)|
 ##Impression 3D
+
+| Objets                   | Quantité | Fichier  |
+|--------------------------|----------|----------|
+| porteur tablette bras    | 2        | [holderarm.stl](https://github.com/FabmsticLig/RobAIR/blob/master/docs/meca/holderarm.stl)|
+| porteur tablette base | 1        | [base_tablette_hoder.stl](https://github.com/FabmsticLig/RobAIR/blob/master/docs/meca/base_tablette_hoder.stl)| 
+| goupille tête servo | 1        | [servomount.stl](https://github.com/FabmsticLig/RobAIR/blob/master/docs/meca/servomount.stl)| 
+| goupille tête | 1        | [goupilletete.stl](https://github.com/FabmsticLig/RobAIR/blob/master/docs/meca/goupilletete.stl)| 
 ###Porte tablette base
 ##PCB
 ###Impression carte connecteurs buste.
