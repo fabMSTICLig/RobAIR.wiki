@@ -50,18 +50,18 @@
 ##Étape 2 : Assemblage base moteurs
 ##Étape 3 : Assemblage boîtier électronique
 
-| Matériel              | Quantité | Type                        |
-|-----------------------|----------|-----------------------------|
-| tige filté m3 150 mm  | 4        |                             | 
+| Matériel               | Quantité | Type                        |
+|------------------------|----------|-----------------------------|
+| tige filetée M3 150 mm | 4        |                             | 
 
 
-| Câbles                   | Longueur | Type                        |
-|--------------------------|----------|-----------------------------|
-| MD49-Relai Rouge         | 80       | section 1.5 mm              | 
-| Alim-Relai Rouge         | 130      | section 1.5 mm              | 
-| MD49-Alim Noir           | 110      | section 1.5 mm              | 
-| Alim-Relai 5V Rouge+Noir | 200      | section 0.2 mm              | 
-| Alim-Arduino 5V Noir     | 200      | section 0.2 mm              | 
+| Côté 1    | Tension | Couleur    | Longueur | Section |Côté 2   |
+|-----------|---------|------------|----------|---------|---------|
+| MD49      | 24      | Rouge      | 80       | 1.5     | Relais  |
+| Alim      | 24      | Rouge      | 130      | 1.5     | Relais  |
+| MD49      | 24      | Noir       | 110      | 1.5     | Alim    |
+| Alim      | 5       | Rouge+Noir | 200      | 0.2     | Relais  |
+| Alim      | 5       | Noir       | 200      | 0.2     | Arduino |
 
 
 ##Étape 4 : Assemblage tête
