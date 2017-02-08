@@ -49,6 +49,12 @@
 ##Étape 1 : Préparation des pots
 ##Étape 2 : Assemblage base moteurs
 ##Étape 3 : Assemblage boîtier électronique
+
+| Matériel              | Quantité | Type                        |
+|-----------------------|----------|-----------------------------|
+| tige filté m3 150 mm  | 4        |                             | 
+
+
 | Câbles                   | Longueur | Type                        |
 |--------------------------|----------|-----------------------------|
 | MD49-Relai Rouge         | 80       | section 1.5 mm              | 
