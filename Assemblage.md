@@ -62,6 +62,7 @@
 | MD49      | 24      | Noir       | 110      | 1.5     | Alim    |
 | Alim      | 5       | Rouge+Noir | 200      | 0.2     | Relais  |
 | Alim      | 5       | Noir       | 200      | 0.2     | Arduino |
+| Relais    | 5 ttl   | Jaune      | 150      | 0.2     | Arduino |
 
 
 ##Étape 4 : Assemblage tête
