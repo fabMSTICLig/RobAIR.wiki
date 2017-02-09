@@ -74,14 +74,14 @@
 ##Étape 6 : Assemblage porte tablette
 ##Étape 7 : Installation capteurs
 ##Étape 8 : Câblages
-| Câbles                | Longueur | Type                        |
-|-----------------------|----------|-----------------------------|
-| Data buste            | 1400     | gaine 8 câbles              | 
-| Alimentation 5V Buste | 1400     | section 1.5 mm              | 
-| Alim Batterie Rouge   | 340      | section 1.5 mm              | 
-| Alim Batterie Noir    | 340      | section 1.5 mm              | 
-| Charge Batterie Rouge | 360      | section 1.5 mm              | 
-| Charge Batterie Noir  | 210      | section 1.5 mm              | 
 
+| Côté 1    | Tension | Couleur    | Longueur | Section |Côté 2       |
+|-----------|---------|------------|----------|---------|-------------|
+| Arduino   | 24      | Rouge      | 1400     | 8* 0.2  | Carte haute |
+| Alim      | 5       | Rouge+Noir | 1400     | 1.5     | Carte haute |
+| Alim      | 24      | Rouge+Noir | 340      | 1.5     | Batterie    |
+| Alim      | 24      | Rouge      | 360      | 1.5     | Chargeur +  |
+| Alim      | 24      | Noir       | 210      | 1.5     | Chargeur -  |
+| Batterie  | 24      | Rouge      | 210      | 1.5     | Batterie    |
 
 
