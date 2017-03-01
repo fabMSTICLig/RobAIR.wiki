@@ -3,9 +3,9 @@
 |Pin | Connexion      |
 |----|----------------|
 |5   | Relais md49    |
-|2   | ARU            |
 |3   | Yeux           |
 |4   | Servo tête     |
+|2   | ARU            |
 |A0  | Bumper Avant   |
 |A1  | Bumper Arrière |
 |A2  | Toucher droit  |
