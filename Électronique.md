@@ -10,6 +10,8 @@
 |A1  | Bumper Arrière |
 |A2  | Toucher droit  |
 |A3  | Toucher gauche |
+|18  | Tx MD49        |
+|19  | Rx MD49        |
 
 #Alimentation
 
