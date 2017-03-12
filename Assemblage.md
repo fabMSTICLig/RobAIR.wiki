@@ -47,6 +47,21 @@
 
 #Assemblage
 ##Étape 1 : Préparation des pots
+
+[[images/potsensemble.JPG]]
+[[images/buste1.JPG]]
+[[images/buste2.JPG]]
+[[images/buste3.JPG]]
+[[images/buste4.JPG]]
+[[images/buste5.JPG]]
+[[images/potbas1.JPG]]
+[[images/potbas2.JPG]]
+[[images/potbas3.JPG]]
+[[images/potbas4.JPG]]
+[[images/potbas5.JPG]]
+[[images/potbas6.JPG]]
+[[images/potbas7.JPG]]
+[[images/potbas8.JPG]]
 ##Étape 2 : Assemblage base moteurs
 ##Étape 3 : Assemblage boîtier électronique
 
