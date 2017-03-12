@@ -50,59 +50,59 @@
 
 [[images/potsensemble.JPG]]
 
-1. Prenez les 2 pots et les pièces en bois.
+Prenez les 2 pots et les pièces en bois.
 
 [[images/buste1.JPG]]
 
-2. Placez la pièce du cou sur le pot du buste et percez les 4 trous avec un foret de 4 mm
+Placez la pièce du cou sur le pot du buste et percez les 4 trous avec un foret de 4 mm
 
 [[images/buste2.JPG]]
 
-3. Placez les 4 vis dans pièces sans les visser, puis à l'aide de la dremel détourer le trou du servo et celui du passe câble.
+Placez les 4 vis dans pièces sans les visser, puis à l'aide de la dremel détourer le trou du servo et celui du passe câble.
 
 [[images/buste3.JPG]]
 
-4. Résultat après détourage.
+Résultat après détourage.
 
 [[images/buste4.JPG]]
 
-5. Utilisez une équerre et un fil de plombs afin de faire une marque en bas du pot alignée sur l'emplacement du servo.
+Utilisez une équerre et un fil de plombs afin de faire une marque en bas du pot alignée sur l'emplacement du servo.
 
 [[images/buste5.JPG]]
 
-6. Placez le guide en alignant la marque à une extrémité d'une encoche. Détourez ensuite les 4 encoches.
+Placez le guide en alignant la marque à une extrémité d'une encoche. Détourez ensuite les 4 encoches.
 
 [[images/potbas1.JPG]]
 
-7. Placez le guide de sur le pot du bas.
+Placez le guide de sur le pot du bas.
 
 [[images/potbas2.JPG]]
 
-8. Percez les 4 trous avec un foret 3.5mm.
+Percez les 4 trous avec un foret 3.5mm.
 
 [[images/potbas3.JPG]]
 
-9. Visez 4 boulons M4 à tête plate, en les laissant dépasser d'un centimètre environ.
+Visez 4 boulons M4 à tête plate, en les laissant dépasser d'un centimètre environ.
 
 [[images/potbas4.JPG]]
 
-10. Faite deux marques alignées aux vis du haut.
+Faite deux marques alignées aux vis du haut.
 
 [[images/potbas5.JPG]]
 
-11. Placez une des plaques de la base aligné aux marques
+Placez une des plaques de la base aligné aux marques
 
 [[images/potbas6.JPG]]
 
-12. Percez les 4 trous des vis de fixation.
+Percez les 4 trous des vis de fixation.
 
 [[images/potbas7.JPG]]
 
-13. Repassez la perceuse en inclinant la perceuse vers l'intérieur.
+Repassez la perceuse en inclinant la perceuse vers l'intérieur.
 
 [[images/potbas8.JPG]]
 
-14. Installez les boulons de fixation.
+Installez les boulons de fixation.
 
 ##Étape 2 : Assemblage base moteurs
 ##Étape 3 : Assemblage boîtier électronique
