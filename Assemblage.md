@@ -80,7 +80,11 @@ Utilisez une équerre et un fil de plombs afin de faire une marque en bas du pot
 
 [[images/buste5.JPG]]
 
-Placez le guide en alignant la marque à une extrémité d'une encoche. Détourez ensuite les 4 encoches.
+Placez le guide en alignant la marque à une extrémité d'une encoche.
+
+[[images/buste6.JPG]]
+
+Détourez ensuite les 4 encoches.
 
 [[images/potbas1.JPG]]
 
@@ -111,6 +115,10 @@ Percez les 4 trous des vis de fixation avec un foret 5mm.
 Repassez la perceuse en inclinant la perceuse vers l'intérieur.
 
 [[images/potbas8.JPG]]
+
+Détourez au niveau des marques afin de laisser la place pour les visses des roues de support.
+
+[[images/potbas9.JPG]]
 
 Installez les boulons de fixation.
 
