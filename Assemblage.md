@@ -94,7 +94,7 @@ Placez une des plaques de la base aligné aux marques
 
 [[images/potbas6.JPG]]
 
-Percez les 4 trous des vis de fixation.
+Percez les 4 trous des vis de fixation avec un foret 5mm.
 
 [[images/potbas7.JPG]]
 
@@ -127,6 +127,9 @@ Installez les boulons de fixation.
 | Matériel              | Quantité | Type                        |
 |-----------------------|----------|-----------------------------|
 | tige filté m4 250 mm  | 4        |                             | 
+| écrou M4              | 8        | |
+| écrou M4 indésserable | 4        | |
+| clips 4mm             | 12       | |
 
 ##Étape 6 : Assemblage porte tablette
 ##Étape 7 : Installation capteurs
