@@ -150,6 +150,8 @@ Installez les boulons de fixation.
 | écrou M4 indésserable | 4        |   |
 | clips 4mm             | 12       |   |
 
+Dimensions plexi matrice led : 235x50mm marge 10mm => 255x70mm
+
 ## Étape 6 : Assemblage porte tablette
 
 ## Étape 7 : Installation capteurs
