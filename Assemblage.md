@@ -150,19 +150,33 @@ Installez les boulons de fixation.
 | écrou M4 indésserable | 4        |   |
 | clips 4mm             | 12       |   |
 
+Dimensions plexi matrice led : 235x50mm marge 10mm => 255x70mm
+
+
+[[images/tete1.JPG]]
+[[images/tete2.JPG]]
+[[images/tete3.JPG]]
+[[images/tete4.JPG]]
+[[images/tete5.JPG]]
+[[images/tete6.JPG]]
+[[images/tete7.JPG]]
+[[images/tete8.JPG]]
+[[images/tete9.JPG]]
+[[images/tete10.JPG]]
+
 ## Étape 6 : Assemblage porte tablette
 
 ## Étape 7 : Installation capteurs
 
 ## Étape 8 : Câblages
 
-| Côté 1    | Tension | Couleur    | Longueur | Section |Côté 2       |
-|-----------|---------|------------|----------|---------|-------------|
-| Arduino   | 24      | Rouge      | 1400     | 8* 0.2  | Carte haute |
-| Alim      | 5       | Rouge+Noir | 1400     | 1.5     | Carte haute |
-| Alim      | 24      | Rouge+Noir | 340      | 1.5     | Batterie    |
-| Alim      | 24      | Rouge      | 360      | 1.5     | Chargeur +  |
-| Alim      | 24      | Noir       | 210      | 1.5     | Chargeur -  |
-| Batterie  | 24      | Rouge      | 210      | 1.5     | Batterie    |
+| Côté 1    | Connecteur | Tension | Couleur    | Longueur | Section | Connecteur    |Côté 2       |
+|-----------|------------|---------|------------|----------|---------|---------------|-------------|
+| Arduino   | 2.56 male  | 24      | Rouge      | 1400     | 8* 0.2  | 2.56 femelle  | Carte haute |
+| Alim      | 5.08 male  | 5       | Rouge+Noir | 1400     | 1.5     | 5.08 male     | Carte haute |
+| Alim      | 5.08 male  | 24      | Rouge+Noir | 340      | 1.5     | cosses femelles | Batterie    |
+| Alim      | 5.08 male  | 24      | Rouge      | 360      | 1.5     | cosse ronde R | Chargeur +  |
+| Alim      | 5.08 male  | 24      | Noir       | 210      | 1.5     | cosse ronde B | Chargeur -  |
+| Batterie  | cosse femelle | 24      | Rouge      | 210      | 1.5     | cosse femelle | Batterie    |
 
 
