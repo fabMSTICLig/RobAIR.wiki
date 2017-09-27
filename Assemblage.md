@@ -172,11 +172,12 @@ Dimensions plexi matrice led : 235x50mm marge 10mm => 255x70mm
 
 | Côté 1    | Connecteur | Tension | Couleur    | Longueur | Section | Connecteur    |Côté 2       |
 |-----------|------------|---------|------------|----------|---------|---------------|-------------|
-| Arduino   | 2.56 male  | 24      | Rouge      | 1400     | 8* 0.2  | 2.56 femelle  | Carte haute |
-| Alim      | 5.08 male  | 5       | Rouge+Noir | 1400     | 1.5     | 5.08 male     | Carte haute |
-| Alim      | 5.08 male  | 24      | Rouge+Noir | 340      | 1.5     | cosses femelles | Batterie    |
-| Alim      | 5.08 male  | 24      | Rouge      | 360      | 1.5     | cosse ronde R | Chargeur +  |
-| Alim      | 5.08 male  | 24      | Noir       | 210      | 1.5     | cosse ronde B | Chargeur -  |
-| Batterie  | cosse femelle | 24      | Rouge      | 210      | 1.5     | cosse femelle | Batterie    |
+| Arduino   | 2.56 mâle  | 24      | Nappe      | 1400     | 8* 0.2  | 2.56 femelle  | Carte haute |
+| Alim      | 5.08 mâle  | 5       | Rouge+Noir | 1400     | 1.5     | 5.08 mâle     | Carte haute |
+| Alim      | 5.08 mâle  | 24      | Rouge+Noir | 340      | 1.5     | cosses femelles | Batterie    |
+| Alim      | 5.08 mâle  | 24      | Rouge      | 360      | 1.5     | cosse ronde R | Chargeur +  |
+| Alim      | 5.08 mâle  | 24      | Noir       | 210      | 1.5     | cosse ronde B | Chargeur -  |
+| Batterie  | cosse femelle | 24   | Rouge      | 210      | 1.5     | cosse femelle | Batterie    |
+| Alim SW   | 5.08 mâle  | 24      | Rouge*2    | 180      | 1.5     | cosse femelle | Switch      |
 
 
