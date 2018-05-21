@@ -1,4 +1,4 @@
 * Assemblage
   * [Tête](https://github.com/fabMSTICLig/RobAIR/wiki/Tête)
-  * Corps
+  * [Corps](https://github.com/fabMSTICLig/RobAIR/wiki/Corps)
   * Base roulante

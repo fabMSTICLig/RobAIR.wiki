@@ -44,11 +44,11 @@
 * Percer un trou de 18mm avec une mèche à bois.
 
 # Assemblage
-* Sur chaque tige filetée viser un boulon a 40mm d'une des extrémitée.
-* Enfiler les deux pièces goupilletete sur les tiges coté boulon.
+* Sur chaque tige filetée viser un écrou a 40mm d'une des extrémitée.
+* Enfiler les deux pièces goupilletete sur les tiges coté écrou.
 * Enfiler les deux paires de tiges dans la coque avec la pièce T1
 * Le trou pour les câbles doit être centré avec la paire de tiges filetés.
-* Mettre les boulons indéssérable au bout des tiges et reserrer les boulons mis à la première étape.
+* Mettre les écrous indéssérable au bout des tiges et reserrer les écrous mis à la première étape.
 * Avec un mini pointeur laser, faire un trou de 4mm sur le bord de la coque aligné avec les trous des deux goupilletete.
 * Placer une pièce T3 avec les rainures à l'avant, du coté du trous pour les câbles de la pièce T1
 * La pièce T3 doit être poser sur la coque, rajouter des clips sur les tiges filetées pour soutenir la pièce.
@@ -61,6 +61,6 @@
 * Faire passer tous les câbles dans le trou prévu dans la pièce T1.
 * Insérer le bumper avec la coque dans les tiges filetées.
 * Si les tiges dépassent de plus de 5mm, les redécouper.
-* Viser les 4 derniers boulon sur les tiges filetées.
+* Viser les 4 derniers écrous sur les tiges filetées.
 * Refermer le bumper.s
 * Poser la vicière en fermant par du vinyl.
