@@ -3,14 +3,14 @@
 * ELHO Pure soft round D30cm Blanc 10L
 * Placer la pièce CP1 sur le pot du buste et percer les 4 trous avec un foret de 4 mm
 * Placer les 4 boulons dans la pièce sans les visser, puis à l'aide de la dremel détourer le trou du servo et celui du passe câble.
-* Utiliser une équerre et un fil de plombs afin de faire une marque en bas du pot alignée sur l'emplacement du servo.
+* Utiliser une équerre et un fil de plombs afin de faire une marque en haut du pot alignée sur l'emplacement du servo côté passe câble (le devant du robot).
 * Placer la pièce CP2 en alignant la marque à une extrémité d'une encoche.
-* Détourer ensuite les 4 encoches.
+* Détourer les 4 encoches.
 ## Pot du bas
 * Pot fleur Essence D45 H66.5
-* Placer la pièce CP3 de sur le pot du bas.
+* Placer la pièce CP3 de sur le pot du bas retourné.
 * Percer les 4 trous avec un foret 3.5mm.
-* Visser 4 boulons M4 à tête plate, en les laissant dépasser d'un centimètre environ.
+* Visser 4 boulons M4 à tête plate, en les laissant dépasser d'un centimètre environ. Ajuster en serrant et désserrant avec le pot du buste.
 * Faire deux marques alignées aux boulons du haut.
 * Placer une des plaques de la base (B1) alignée aux marques.
 * Percer les 4 trous des vis de fixation avec un foret 5mm.
@@ -18,8 +18,26 @@
 * Détourer au niveau des marques afin de laisser la place pour les boulons des roues de support.
 # Assemblage
 * Fixer le servo moteur à la pièce C1
-* Fixer la pièce C1 sur le pot du buste avec 4 boulons + écrous
+* Fixer la pièce C1 sur le pot du buste avec 4 boulons + écrous (M4x20)
 * Sur le pot du bas, mettre les boulons dans les 4 trous en haut du pot. Ils permettent la fixation à la base. 
 * Utiliser des écrous pour qu'ils restent en place.
-* Tester que les 4 boulons rentre bien dans la plaque de la base (B1).
+* Tester que les 4 boulons rentrent bien dans la plaque de la base (B1).
 * Serrer ou déserrer les écrous en conséquence.
+# Porte tablette
+* Découper au laser les pièces du fichier holdertablet.svg dans du plexi 5mm :
+    * H1 et H2 en un exemplaire
+    * H3a ou H3b en deux exemplaires selon la taille de la tablette
+* Percer sur une profondeur de 3mm au niveau des cercles autour des deux trous extérieurs avec une mèche à bois de 10mm .
+* Imprimmer la pièce holdertablet_base.stl et la pièce holdertablet_arm.stl en deux exemplaires
+* Poser le pot du buste sur un table
+* Aligner la pièce holdertablet_base sur le devant du pot et poser la pièce H2 dessus
+* Avec un stylo marque l'emplacment des 4 trous les plus au centre de la pièce H2
+* Percer les 4 trous avec un foret 4mm. Pour les trous inférieurs bien penser à traverser également le rebort intérieur du pot. 
+* Passer deux boulons M4x40mm dans la pièce H1 puis dans les trous centraux de la pièce H2
+* Ajouter deux boulons M4x40mm sur les deux trous inférieurs restant et fixer le tout au pot avec des écrous.
+* Fixer la pièce holdertablet_base à la pièce H1 avec deux boulons + écrous (M4x15mm)
+* Fixer les holdertablet_arm aux pièces H3 en utilisant des boulons + écrous (M4x40mm)
+* Fixer, sans serrer, les pièces H3 à la pièce H2 avec des boulons M4x15mm et des écrous indessérables. 
+* Tester l'emplacement des engrenages avec la tablette. 
+* Serrer les écrous pour que les pièces H3 ne sortent pas de l'engrenage mais tout en restant mobiles.
+

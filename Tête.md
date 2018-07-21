@@ -13,13 +13,13 @@
   * Ouvrir entièrement le bumper
   * Sur la partie basse blanche, noter l'emplacement des 4 trous de fixation
   * Percer la partie blanche avec un foret 10mm aux emplacements marqués
-  * Sur la partie électronique souder 2 paires de fils de 50cm. Une paire jaune pour le bouton et une paire rouge et noir pour la led. Les connecteur de fin sont des mâles.
+  * Sur la partie électronique souder 2 paires de fils de 50cm. Une paire jaune pour le bouton et une paire rouge et noir pour la led. Les connecteur de fin sont des connecteurs mâles.
 * Matrice Yeux
   * Decouper sur une plaque de PVC thermoformable un rectangle de 255x70mm
   * Dessiner un rectangle au centre de 235x50mm, soit à 10mm de chaque bord.
   * Découper 5 bandes de 14 leds.
   * Déposer les bandes sur le rectangle de PVC de manière à créer une matrice de leds. L'entrée de la matrice (Din) doit se trouver en haut à gauche.
-  * Souder ensemble les différentes bandes de led. Le fil de donnée doit serpenter. Les fils d'alimentation peuvent être redondant.
+  * Souder ensemble les différentes bandes de led. Le fil de données doit serpenter. Les fils d'alimentation peuvent être redondant.
   * Rajouter le cablage (3 fils) de 500mm. Le connecteur de fin doit être un mâle avec l'ordre (GND, 5V, Data) (Noir, Rouge, Jaune)
   * Découper une encoche de 20x10mm en haut et en bas au centre du rectangle de PVC
   * Mettre de la colle chaude sur les cotés pour protéger les soudures et maintenir les leds sur le PVC.
@@ -62,5 +62,5 @@
 * Insérer le bumper avec la coque dans les tiges filetées.
 * Si les tiges dépassent de plus de 5mm, les redécouper.
 * Viser les 4 derniers écrous sur les tiges filetées.
-* Refermer le bumper.s
+* Refermer le bumper.
 * Poser la vicière en fermant par du vinyl.
