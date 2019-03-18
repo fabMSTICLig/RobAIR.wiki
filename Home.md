@@ -16,8 +16,11 @@ Pour démarrer le robot il suffit de pousser l'interrupteur de l'alimentation g�
 Une fois la base et l'électronique du robot sous-tension, vous pouvez allumer et connecter la tablette par USB au reste du système.
 
 Respectez toujours cet ordre :
+
 1/ Alimentation du Robot
+
 2/ Alimentation de la tablette
+
 3/ Connexion des deux avec le câble USB.
 
 ATTENTION : si vous connectez le robot après la tablette, vous n'êtes pas à l’abri que le robot se déplace de façon inattendue.
