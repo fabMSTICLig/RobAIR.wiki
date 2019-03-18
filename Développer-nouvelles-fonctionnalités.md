@@ -25,7 +25,7 @@ http://wiki.ros.org/sound_play
 ``` bash
 sudo apt-get install ros-kinetic-audio-common
 ```
-Lancement du node sound_play dans un nouveau terminal
+Test du node sound_play dans un nouveau terminal
 
 ``` bash
 rosrun sound_play soundplay_node.py
@@ -42,12 +42,15 @@ Jouer de la synthèse vocale:
 
 ``` bash
 rosrun sound_play say.py "hello world"
+``` 
+
 Jouer un fichier audio
+``` bash
 rosrun sound_play play.py /home/absolute/path/to/sound.wav
 ```
 
 ### Les topics
-Avant d’aller plus loin, nous devons identifier les topics (“sujets”) et le type des messages que nous allons utiliser pour notre nouvelle fonction.
+Avant d’aller plus loin, nous devons identifier les topics (“sujets”) et le type des messages que nous allons utiliser pour notre nouvelle fonction. Un noeud peut émettre et/ou recevoir des messages sur une topic donnée.
 
 Lancer RobAIR :
 
@@ -83,10 +86,13 @@ vérification du bon fonctionnement :
 
 Synthèse vocale
 ``` bash
-rostopic pub /robotsound sound_play/SoundRequest « {sound: -3, command: 1, volume: 1.0, arg :’hello’, arg2: ‘voice_kal_diphone’} »
+rostopic pub /robotsound sound_play/SoundRequest " {sound: -3, command: 1, volume: 1.0, arg :’hello’, arg2: ‘voice_kal_diphone’} "
+```
+Pensez à utiliser l'auto complétion de pour accéder plus rapidement au package et découvrir les paramètres lorsque vous ne les connaissaient pas encore.
 
 Lecture audio
-rostopic pub /robotsound sound_play/SoundRequest « {sound: -2, command: 1, volume:1.0, arg:’/home/robair/RobAIR/interface/media/sound.wav, arg2:’’} »
+``` bash
+rostopic pub /robotsound sound_play/SoundRequest " {sound: -2, command: 1, volume:1.0, arg:’/home/robair/RobAIR/interface/media/sound.wav, arg2:’’} "
 ```
 
 /cmdmotors
@@ -130,16 +136,20 @@ Générer un nouveau package (détail : http://wiki.ros.org/ROS/Tutorials/Creati
 Nous ajoutons en paramètre de cette fonction :
 1/ le nom du package 
 2/ la liste des packages dont il dépend
+``` bash
 catkin_create_pkg sound_robot rospy std_msgs robairmain
+```
 
 Se positionner dans le répertoire src de /catkin_ws
+``` bash
 cd sound_robot 
+```
 
 Comme nous allons utiliser python nous pouvons remplacer le répertoire /src par /scripts
 mv src scripts
 
 Créer un fichier python avec robot_sound.py
-Pour plus de dtéails : http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29
+Pour plus de détails : http://wiki.ros.org/ROS/Tutorials/WritingPublisherSubscriber%28python%29
 
 vim robot_sound.py
 ``` bash
@@ -208,8 +218,8 @@ Ajouter dans le tableau une nouvelle ligne :
 ``` bash
 <tr>
 	<td>
-		<button type=« button» class=«btw btn-default » id=« sound »>
-			<span class=« glyphicon glyphicon-bullhorn »></span>
+		<button type="button" class="btw btn-default" id="sound">
+			<span class="glyphicon glyphicon-bullhorn"></span>
 		</button>
 	</td>
 </tr>
