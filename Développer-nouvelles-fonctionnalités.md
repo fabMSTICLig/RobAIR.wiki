@@ -10,7 +10,7 @@
 Nous proposons une installation automatique du système Ubuntu, ROS Kinetic, Arduino IDE et l’ensemble du code de RobAIR au lien suivant (lien)
 
 ## Architecture de RobAIR
-[[image/architectures.png]]
+[[images/architecture.png]]
 
 ## Ajouter une nouvelle fonctionnalité en ROS
 Objectif de ce tutoriel est de permettre la création de nouvelles fonctions à RobAIR en s'appuyant sur les nodes ROS et les Topics existants. 
