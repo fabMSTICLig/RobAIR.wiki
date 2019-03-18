@@ -13,6 +13,7 @@
   * Ouvrir entièrement le bumper
   * Sur la partie basse blanche, noter l'emplacement des 4 trous de fixation
   * Percer la partie blanche avec un foret 10mm aux emplacements marqués
+![ici](images/bumper_s.jpg)
   * Sur la partie électronique souder 2 paires de fils de 50cm. Une paire jaune pour le bouton et une paire rouge et noir pour la led. Les connecteur de fin sont des connecteurs mâles.
 * Matrice Yeux
   * Decouper sur une plaque de PVC thermoformable un rectangle de 255x70mm
