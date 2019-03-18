@@ -38,13 +38,6 @@ Robair est un robot téléopéré. Cela suppose qu'il existe une connexion Inter
 
 Il est important de noter que RobAIR utilise des ports spécifiques pour la vision conférence : configuration réseau (https://github.com/fabMSTICLig/RobAIR/wiki/Configuration-réseau)
 
-### réseau local ad-hoc avec un routeur 
-
-
-
-### réseau sur Internet
-
-
 ## L'interface de pilotage
 
 ### côté pilote client
