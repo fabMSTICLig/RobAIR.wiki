@@ -20,9 +20,11 @@
   * Decouper sur une plaque de PVC thermoformable un rectangle de 255x70mm
 
 [[images/PVC_s.png]]
-  * Dessiner un rectangle au centre de 235x50mm, soit à 10mm de chaque bord.
 
 [[images/PVC_rect.png]]
+  * Dessiner un rectangle au centre de 235x50mm, soit à 10mm de chaque bord.
+
+[[images/LED_rect2.png]]
   * Découper 5 bandes de 14 leds.
 
 [[images/LED_5.png]]
