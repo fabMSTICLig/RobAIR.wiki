@@ -3,13 +3,20 @@
 * ELHO Pure soft round D30cm Blanc 10L
 * Placer la pièce CP1 sur le pot du buste et percer les 4 trous avec un foret de 4 mm
 * Placer les 4 boulons dans la pièce sans les visser, puis à l'aide de la dremel détourer le trou du servo et celui du passe câble.
+Attention : 
 * Utiliser une équerre et un fil de plombs afin de faire une marque en haut du pot alignée sur l'emplacement du servo côté passe câble (le devant du robot).
 * Placer la pièce CP2 en alignant la marque à une extrémité d'une encoche.
+
+[[images/POTH_repere.png]]
 * Détourer les 4 encoches.
 ## Pot du bas
 * Pot fleur Essence D45 H66.5
 * Placer la pièce CP3 de sur le pot du bas retourné.
+
+[[images/CP3.png]]
 * Percer les 4 trous avec un foret 3.5mm.
+
+[[images/bas_perceuse.png]]
 * Visser 4 boulons M4 à tête plate, en les laissant dépasser d'un centimètre environ. Ajuster en serrant et désserrant avec le pot du buste.
 * Faire deux marques alignées aux boulons du haut.
 * Placer une des plaques de la base (B1) alignée aux marques.
