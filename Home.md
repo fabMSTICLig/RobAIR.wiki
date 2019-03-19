@@ -1,4 +1,4 @@
-Bienvenu sur le wiki de Rob-AIR !
+Bienvenu sur le wiki de RobAIR !
 
 RobAIR est un robot de téléprésence qui permet à une personne distante d'interagir à l'aide d'une application de visio-conférence et une interface de pilotage.
 
