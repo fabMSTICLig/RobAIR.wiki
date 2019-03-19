@@ -2,20 +2,20 @@ Bienvenu sur le wiki de RobAIR !
 
 RobAIR est un robot de téléprésence qui permet à une personne distante d'interagir à l'aide d'une application de visio-conférence et une interface de pilotage.
 
-Les prérequis pour utiliser Robair sont :
+Les pré-requis sont :
 * un robair fonctionnel (matériel et logiciel)
-* une connection http/https disponible entre le navigateur du pilote et le robot
+* une connection internet disponible entre le navigateur du pilote et le robot
 * un ordinateur avec un navigateur web (chrome) côté pilote
 
 # Prise en main du robot
 
 ## Démarrer le robot
 
-Pour démarrer le robot il suffit de pousser l'interrupteur de l'alimentation générale.
+Pour démarrer le robot, pousser l'interrupteur de l'alimentation générale.
 
 Une fois la base et l'électronique du robot sous-tension, vous pouvez allumer et connecter la tablette par USB au reste du système.
 
-Respectez toujours cet ordre :
+**Respectez toujours cet ordre :**
 
 1/ Alimentation du Robot
 
@@ -23,18 +23,18 @@ Respectez toujours cet ordre :
 
 3/ Connexion des deux avec le câble USB.
 
-ATTENTION : si vous connectez le robot après la tablette, vous n'êtes pas à l’abri que le robot se déplace de façon inattendue.
+**ATTENTION** : si vous démarrer le robot avec la tablette déjà connectée, vous n'êtes pas à l’abri que le robot se déplace de façon inattendue.
 
-Une fois la tablette allumée, vous pouvez démarrer le serveur d'application de robair qui permettra le pilotage et l'application de visio-conférence.
+Une fois la tablette allumée, vous pouvez démarrer l'application de robAIR qui permettra le pilotage et l'application de visio-conférence.
 
-Pour cela vous disposer des commandes :
+Pour cela, exécutez les commandes dans une console :
 
 * robair start : lance l'ensemble des noeuds ROS et les serveurs
 * robair stop : permet d'arrêter l'ensemble des noeuds
 
 ## Se connecter à un réseau
 
-Robair est un robot téléopéré. Cela suppose qu'il existe une connexion Internet entre le pilote et le robot. Nous allons décrire brièvement des architectures de base pour utiliser le robot. 
+Robair est un robot téléopéré. Cela suppose qu'il existe une connexion Internet entre le pilote et le robot.
 
 Il est important de noter que RobAIR utilise des ports spécifiques pour la vision conférence : configuration réseau (https://github.com/fabMSTICLig/RobAIR/wiki/Configuration-réseau)
 
