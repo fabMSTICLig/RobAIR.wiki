@@ -5,6 +5,9 @@
 | écrou M4 indésserable | 4        |
 
 # Préparation des divers éléments
+
+[[images/tete1.JPG]]
+
 * Decouper les pièces du fichier tete.svg avec la pièce T3 en trois exemplaires.
 * Imprimer 
   * 12 clips 4mm
@@ -48,25 +51,56 @@
 * Thermophormer les deux coques.
 * Decouper grossièrement le tour des coques.
 * Utiliser une pièce T3 pour déssiner un cercle dans les coques.
+
+[[images/tete2.JPG]]
+
 * Découper aux ciseaux 4mm sous le trait tracé. S'aider des ondulations des coques.
+
 * Coller au scoth double face les pièces T1 et TP1 sur les coques
+
 * Détourer à la dremel les deux coques.
+
+[[images/tete9.JPG]]
+
 * Retirer la pièce TP1 et mettre le bumper à la place.
+
+[[images/tete10.JPG]]
+
 * A l'aide de deux règles faire une marque à XXmm du bas de la coque aligné avec le bumper.
+
 * Percer un trou de 18mm avec une mèche à bois.
 
 # Assemblage
+
 * Sur chaque tige filetée viser un écrou a 40mm d'une des extrémitée.
+
+[[images/tete4.JPG]]
+
 * Enfiler les deux pièces goupilletete sur les tiges coté écrou.
+
+
 * Enfiler les deux paires de tiges dans la coque avec la pièce T1
+
 * Le trou pour les câbles doit être centré avec la paire de tiges filetés.
+
+[[images/tete5.JPG]]
+
 * Mettre les écrous indéssérable au bout des tiges et reserrer les écrous mis à la première étape.
+
 * Avec un mini pointeur laser, faire un trou de 4mm sur le bord de la coque aligné avec les trous des deux goupilletete.
 * Placer une pièce T3 avec les rainures à l'avant, du coté du trous pour les câbles de la pièce T1
+
+[[images/tete6.JPG]]
 * La pièce T3 doit être poser sur la coque, rajouter des clips sur les tiges filetées pour soutenir la pièce.
+
+[[images/tete7.JPG]]
 * Insérer la matrice de led dans les rainures, le câble doit être en haut à gauche.
+
 * Mettre la pièce T4 à l'opposer et mettre la seconde pièce T3 par dessus.
 * Rajouter des clips au dessus pour maintenir le tout.
+
+[[images/tete8.JPG]]
+
 * Positionner la caméra à l'avant et la fixer avec de la colle chaude.
 * Mettre des clips à XXmm de la pièce T3. Ils supporterons le bumper et la coque du haut.
 * Remonter la partie electronique du bumper.
