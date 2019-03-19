@@ -1,14 +1,32 @@
 # Préparation des pots
+Prenez les 2 pots et les pièces en bois.
+
+[[images/potsensemble.JPG]]
 ## Pot du buste
 * ELHO Pure soft round D30cm Blanc 10L
 * Placer la pièce CP1 sur le pot du buste et percer les 4 trous avec un foret de 4 mm
-* Placer les 4 boulons dans la pièce sans les visser, puis à l'aide de la dremel détourer le trou du servo et celui du passe câble.
-Attention : 
+
+[[images/buste1.JPG]]
+
+* Placez les 4 vis dans pièces sans les visser, puis à l'aide de la dremel détourer le trou du servo et celui du passe câble.
+
+[[images/buste2.JPG]]
+
+*  A l'aide de la dremel détourer le trou du servo et celui du passe câble.
+
+[[images/buste3.JPG]]
+
 * Utiliser une équerre et un fil de plombs afin de faire une marque en haut du pot alignée sur l'emplacement du servo côté passe câble (le devant du robot).
+
+[[images/buste4.JPG]]
 * Placer la pièce CP2 en alignant la marque à une extrémité d'une encoche.
 
-[[images/POTH_repere.png]]
+[[images/buste5.JPG]]
+
 * Détourer les 4 encoches.
+
+[[images/buste6.JPG]]
+
 ## Pot du bas
 * Pot fleur Essence D45 H66.5
 * Placer la pièce CP3 de sur le pot du bas retourné.
