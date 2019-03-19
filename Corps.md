@@ -31,16 +31,38 @@ Prenez les 2 pots et les pièces en bois.
 * Pot fleur Essence D45 H66.5
 * Placer la pièce CP3 de sur le pot du bas retourné.
 
-[[images/CP3.png]]
+[[images/potbas1.JPG]]
+
 * Percer les 4 trous avec un foret 3.5mm.
 
-[[images/bas_perceuse.png]]
+[[images/potbas2.JPG]]
+
 * Visser 4 boulons M4 à tête plate, en les laissant dépasser d'un centimètre environ. Ajuster en serrant et désserrant avec le pot du buste.
+
+[[images/potbas3.JPG]]
+
 * Faire deux marques alignées aux boulons du haut.
+
+[[images/potbas5.JPG]]
+
 * Placer une des plaques de la base (B1) alignée aux marques.
+
+[[images/potbas6.JPG]]
+
 * Percer les 4 trous des vis de fixation avec un foret 5mm.
+
 * Repasser la perceuse en l'inclinant vers l'intérieur.
+
+[[images/potbas7.JPG]]
+
 * Détourer au niveau des marques afin de laisser la place pour les boulons des roues de support.
+
+[[images/potbas8.JPG]]
+
+* Installez les boulons de fixation.
+
+[[images/potbas9.JPG]]
+
 # Assemblage
 * Fixer le servo moteur à la pièce C1
 * Fixer la pièce C1 sur le pot du buste avec 4 boulons + écrous (M4x20)
