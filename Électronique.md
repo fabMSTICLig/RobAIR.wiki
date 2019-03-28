@@ -27,3 +27,31 @@
 | Ampli Audio | 12      | 0.5       |
 | Moteur      | 24      | 10        |
 
+
+
+## PCB
+
+### Impression carte connecteurs buste.
+
+### Soudage carte connecteurs buste.
+
+### Soudage shield proto arduino.
+
+[[images/assprotoardui1.JPG]]
+
+1. Soudez l'ensemble des connecteurs permettant la connexion à la carte arduino mega, sauf les pins A16 à A55.
+
+[[images/assprotoardui2.JPG]]
+
+2. Soudez les connecteurs femelles : Digital 0 à 7 et 14 à 21, GND (haut gauche et bas droite), 5V+GND (bas gauche)
+3. Placez les 5 résistances
+
+[[images/assprotoardui3.JPG]]
+
+4. Repliez les pattes des résistances afin de les connecter d'une part au GND, de l'autre à la première rangée de connecteurs femelles.
+
+[[images/assprotoardui4.JPG]]
+
+5. Connectez la première rangée de connecteurs femelles au pins AN0-AN3 (fils jaunes)
+6. Connectez la seconde rangée de connecteurs femelles au 5V (fil rouge)
+7. Connectez la résistance isolée d'une part à la pin D2 et de l'autre au GND
