@@ -65,8 +65,18 @@ Prenez les 2 pots et les pièces en bois.
 
 # Assemblage
 * Fixer le servo moteur à la pièce C1
+
+[[images/servo0.JPG]]
+
 * Fixer la pièce C1 sur le pot du buste avec 4 boulons + écrous (M4x20)
-* Sur le pot du bas, mettre les boulons dans les 4 trous en haut du pot. Ils permettent la fixation à la base. 
+
+[[images/servo1.JPG]] [[images/servo2.JPG]]
+
+* Sur le pot du bas, mettre les boulons dans les 4 trous en haut du pot. Ils permettent la fixation à la base.
+
+
+[[images/fixation.JPG]]
+ 
 * Utiliser des écrous pour qu'ils restent en place.
 * Tester que les 4 boulons rentrent bien dans la plaque de la base (B1).
 * Serrer ou déserrer les écrous en conséquence.
