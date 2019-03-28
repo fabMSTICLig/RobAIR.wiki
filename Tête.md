@@ -140,4 +140,9 @@
 
 * Viser les 4 derniers écrous sur les tiges filetées.
 * Refermer le bumper.
+
+[[images/tete11.JPG]]
+
 * Poser la visière en fermant par du vinyl.
+
+[[images/visiere.JPG]]
