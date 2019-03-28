@@ -60,6 +60,8 @@
 
 * Découper aux ciseaux 4mm sous le trait tracé. S'aider des ondulations des coques.
 
+[[images/decoupe.JPG]]
+
 * Coller au scoth double face les pièces T1 et TP1 sur les coques
 
 [[images/tete2.JPG]][[images/tete2bis.JPG]][[images/tete2bisbis.JPG]]
@@ -98,6 +100,9 @@
 * Mettre les écrous indéssérable au bout des tiges et reserrer les écrous mis à la première étape.
 
 * Avec un mini pointeur laser, faire un trou de 4mm sur le bord de la coque aligné avec les trous des deux goupilletete.
+
+[[images/laser.JPG]] [[images/laser2.JPG]]
+
 * Placer une pièce T3 avec les rainures à l'avant, du coté du trous pour les câbles de la pièce T1
 
 [[images/tete6.JPG]]
@@ -106,7 +111,12 @@
 [[images/tete7.JPG]]
 * Insérer la matrice de led dans les rainures, le câble doit être en haut à gauche.
 
+[[images/matriceLED.JPG]]
+
 * Mettre la pièce T4 à l'opposer et mettre la seconde pièce T3 par dessus.
+
+[[images/T3T4.JPG]]
+
 * Rajouter des clips au dessus pour maintenir le tout.
 
 [[images/tete8.JPG]]
@@ -116,9 +126,18 @@
 * Mettre des clips à XXmm de la pièce T3. Ils supporterons le bumper et la coque du haut.
 
 * Remonter la partie electronique du bumper.
+
+[[images/bumper_elec.JPG]]
+
 * Faire passer tous les câbles dans le trou prévu dans la pièce T1.
 * Insérer le bumper avec la coque dans les tiges filetées.
+
+[[images/bumper_tige0.JPG]]
+
 * Si les tiges dépassent de plus de 5mm, les redécouper.
+
+[[images/bumper_tige1.JPG]]
+
 * Viser les 4 derniers écrous sur les tiges filetées.
 * Refermer le bumper.
-* Poser la vicière en fermant par du vinyl.
+* Poser la visière en fermant par du vinyl.
