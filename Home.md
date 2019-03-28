@@ -49,7 +49,7 @@ Le Certificat
 
 
 
-### Problèmes et solutions connus
+## Problèmes et solutions connus
 
 * Si le robot se met à bouger tout seul :
 ** vous avez sans doute lancer la commande robair start avant d’avoir brancher le câble du HUB USB ; appuyez sur le bouton d’arrêt
