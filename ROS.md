@@ -2,6 +2,7 @@
 [[images/architecture.png]]
 
 #Liste des messages ROS
+
 | Topic          | Type                  | Fonction                                            |
 |----------------|-----------------------|-----------------------------------------------------|
 | /battery_level | std_msgs::Int32      | Niveau de la batterie                               |
