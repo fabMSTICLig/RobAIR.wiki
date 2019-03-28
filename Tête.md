@@ -108,7 +108,13 @@
 [[images/tete8.JPG]]
 
 * Positionner la caméra à l'avant et la fixer avec de la colle chaude.
+
+[[images/camera0.JPG]]
+
 * Mettre des clips à XXmm de la pièce T3. Ils supporterons le bumper et la coque du haut.
+
+[[images/camera1.JPG]]
+
 * Remonter la partie electronique du bumper.
 * Faire passer tous les câbles dans le trou prévu dans la pièce T1.
 * Insérer le bumper avec la coque dans les tiges filetées.
