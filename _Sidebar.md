@@ -5,6 +5,6 @@
   * [Cartes électroniques](https://github.com/fabMSTICLig/RobAIR/wiki/Électronique)
 * Logiciel
   * [Configuration réseau](https://github.com/fabMSTICLig/RobAIR/wiki/Configuration-réseau)
-  * [Ajouter des fonctions]
+  * [Développer-nouvelles-fonctionnalités](https://github.com/fabMSTICLig/RobAIR/wiki/Configuration-réseau)
 
 
