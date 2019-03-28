@@ -28,9 +28,13 @@
 
 # Assemblage base
 - Découper au laser la pièce B1 en 10mm ou deux fois 5mm.
+[[images/base1.JPG]]
 - Prendre les équerres du kit MD49 et les fixer sur la pièce B1 avec des écrous M4.
+[[images/base2.JPG]]
 - fixer les moteurs sur les équerres avec les vis du kit.
+[[images/base3.JPG]]
 - Fixer les roues sur les axes des moteurs.
+[[images/base4.JPG]]
 - Prendre les roues folles et les fixer à la base avec un écrou M8. Bien penser a mettre une rondelle de chaque côté de la pièce B1.
 - Fixer les batteries avec les bandes scratch. Les cosse des bateries doivent être du côté du trou pour l'intérupteur. Si les bandes sont trop longues ne pas hésiter à les racourcir en les ratachant avec des agraffes.
 - Fixer la tour électrique au milieu des batteries
