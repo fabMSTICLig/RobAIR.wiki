@@ -47,6 +47,7 @@
 
 # Préparation des coques
 * Prendre la partie inférieure d'un pot de fleur LECHUZA Puro 20x39 Cm et la remplir de platre afin qu'elle résiste à la pression de la thermophormeuse.
+[[images/tete0.JPG]]
 * Déposer le vinyl de la couleur souhaitée sur les 2 plaques à thermoformer.
 * Thermophormer les deux coques.
 * Decouper grossièrement le tour des coques.
