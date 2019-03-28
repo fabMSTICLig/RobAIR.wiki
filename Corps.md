@@ -89,9 +89,12 @@ Prenez les 2 pots et les pièces en bois.
 * Poser le pot du buste sur un table
 * Aligner la pièce holdertablet_base sur le devant du pot et poser la pièce H2 dessus
 * Avec un stylo marque l'emplacment des 4 trous les plus au centre de la pièce H2
+[[images/tab_holder1.JPG]]
 * Percer les 4 trous avec un foret 4mm. Pour les trous inférieurs bien penser à traverser également le rebort intérieur du pot. 
+[[images/tab_holder2.JPG]]
 * Passer deux boulons M4x40mm dans la pièce H1 puis dans les trous centraux de la pièce H2
 * Ajouter deux boulons M4x40mm sur les deux trous inférieurs restant et fixer le tout au pot avec des écrous.
+[[images/tab_holder2.JPG]]
 * Fixer la pièce holdertablet_base à la pièce H1 avec deux boulons + écrous (M4x15mm)
 * Fixer les holdertablet_arm aux pièces H3 en utilisant des boulons + écrous (M4x40mm)
 * Fixer, sans serrer, les pièces H3 à la pièce H2 avec des boulons M4x15mm et des écrous indessérables. 
