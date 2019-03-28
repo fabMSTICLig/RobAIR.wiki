@@ -62,7 +62,7 @@
 
 * Coller au scoth double face les pièces T1 et TP1 sur les coques
 
-[[images/tete2.JPG]][[images/tete2bis.JPG]]
+[[images/tete2.JPG]][[images/tete2bis.JPG]][[images/tete2bisbis.JPG]]
 
 * Détourer à la dremel les deux coques.
 
