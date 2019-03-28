@@ -36,5 +36,8 @@
 - Fixer les roues sur les axes des moteurs.
 [[images/base4.JPG]]
 - Prendre les roues folles et les fixer à la base avec un écrou M8. Bien penser a mettre une rondelle de chaque côté de la pièce B1.
+[[images/roue_folle.JPG]]
 - Fixer les batteries avec les bandes scratch. Les cosse des bateries doivent être du côté du trou pour l'intérupteur. Si les bandes sont trop longues ne pas hésiter à les racourcir en les ratachant avec des agraffes.
 - Fixer la tour électrique au milieu des batteries
+[[images/ass4.JPG]]
+[[images/batterie.JPG]]
