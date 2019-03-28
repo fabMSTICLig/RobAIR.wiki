@@ -39,5 +39,4 @@
 [[images/roue_folle.JPG]]
 - Fixer les batteries avec les bandes scratch. Les cosse des bateries doivent être du côté du trou pour l'intérupteur. Si les bandes sont trop longues ne pas hésiter à les racourcir en les ratachant avec des agraffes.
 - Fixer la tour électrique au milieu des batteries
-[[images/ass4.JPG]]
 [[images/batterie.JPG]]
