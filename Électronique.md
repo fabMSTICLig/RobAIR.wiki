@@ -28,7 +28,7 @@
 | Moteur      | 24      | 10        |
 
 ## Schéma général
-[[images/schema_elec.JPG]]
+[[images/schema_elec.PNG]]
 
 
 ## PCB
