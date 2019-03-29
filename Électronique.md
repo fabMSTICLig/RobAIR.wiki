@@ -28,15 +28,13 @@
 | Moteur      | 24      | 10        |
 
 ## Schéma général
-[[images/schema_elec.JPG]]
+[[images/schema_elec.jpg]]
 
 
 ## PCB
 
 ### Carte Alimentation
 [[images/carte_alim.JPG]]
-
-### Impression carte connecteurs buste.
 
 ### Soudage carte connecteurs buste.
 [[images/carte_distrib.JPG]]
