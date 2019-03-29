@@ -32,7 +32,7 @@
 ## PCB
 
 ### Carte Alimentation
-images/carte_alim.JPG
+[[images/carte_alim.JPG]]
 
 ### Impression carte connecteurs buste.
 
