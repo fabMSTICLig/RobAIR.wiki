@@ -27,6 +27,8 @@
 | Ampli Audio | 12      | 0.5       |
 | Moteur      | 24      | 10        |
 
+## Schéma général
+[[images/schema_elec.JPG]]
 
 
 ## PCB
