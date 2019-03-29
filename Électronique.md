@@ -31,9 +31,15 @@
 
 ## PCB
 
+### Carte Alimentation
+images/carte_alim.JPG
+
 ### Impression carte connecteurs buste.
 
 ### Soudage carte connecteurs buste.
+[[images/carte_distrib.JPG]]
+[[images/carte_distrib1.JPG]]
+[[images/carte_distrib2.JPG]]
 
 ### Soudage shield proto arduino.
 
