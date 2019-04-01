@@ -93,11 +93,16 @@ Prenez les 2 pots et les pièces en bois.
 * Percer les 4 trous avec un foret 4mm. Pour les trous inférieurs bien penser à traverser également le rebort intérieur du pot. 
 [[images/tab_holder2.JPG]]
 * Passer deux boulons M4x40mm dans la pièce H1 puis dans les trous centraux de la pièce H2
+[[images/tab_holder3.jpg]]
 * Ajouter deux boulons M4x40mm sur les deux trous inférieurs restant et fixer le tout au pot avec des écrous.
-[[images/tab_holder2.JPG]]
+[[images/tab_holder4.jpg]]
 * Fixer la pièce holdertablet_base à la pièce H1 avec deux boulons + écrous (M4x15mm)
+[[images/tab_holder5.jpg]]
 * Fixer les holdertablet_arm aux pièces H3 en utilisant des boulons + écrous (M4x40mm)
-* Fixer, sans serrer, les pièces H3 à la pièce H2 avec des boulons M4x15mm et des écrous indessérables. 
+[[images/tab_holder6.jpg]]
+* Fixer, sans serrer, les pièces H3 à la pièce H2 avec des boulons M4x15mm et des écrous indessérables.
+ 
 * Tester l'emplacement des engrenages avec la tablette. 
 * Serrer les écrous pour que les pièces H3 ne sortent pas de l'engrenage mais tout en restant mobiles.
+[[images/tab_holder7.jpg]]
 
