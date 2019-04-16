@@ -74,7 +74,7 @@
 
 [[images/tete10.JPG]]
 
-* A l'aide de deux règles faire une marque à XXmm du bas de la coque aligné avec le bumper.
+* A l'aide de deux règles faire une marque à 8mm du bas (correspond au point le plus bas de l'objectif de votre caméra)de la coque aligné avec le bumper.
 
 [[images/camera0.JPG]]
 
